@@ -1,0 +1,11 @@
+[project]
+name = 'promptdiff-cli'
+version = '0.1.0'
+description = 'Semantic line diffs for prompt revisions with removed-constraint checks.'
+readme = 'README.md'
+requires-python = '>=3.10'
+authors = [{ name = 'hethroat' }]
+license = { text = 'MIT' }
+
+[project.scripts]
+promptdiff = 'promptdiff:main'
