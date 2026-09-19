@@ -1,7 +1,13 @@
 # promptdiff-cli
 
-Compare prompt revisions and flag removed constraints.
+A small, stdlib-only command line tool for comparing two prompt revision files. It normalizes whitespace and case before diffing so formatting edits do not hide real changes, then calls out constraint lines that disappear from the newer revision.
 
 ```
 python promptdiff.py v1.md v2.md
+```
+
+Use `--json` for structured output. Run the tests with:
+
+```
+python -m unittest discover -s tests
 ```
